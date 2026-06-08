@@ -1,0 +1,12 @@
+.input-group { display: flex; flex-direction: column; gap: 6px; }
+.input-group__label { font-size: var(--font-sm); font-weight: 500; color: var(--color-text-secondary); }
+.input-group__field {
+  min-height: 48px; padding: 0 var(--space-4); border-radius: var(--radius-md);
+  font-size: var(--font-md); background: var(--color-surface);
+  border: 1px solid var(--color-border); color: var(--color-text-primary);
+  outline: none; transition: border-color 0.15s;
+}
+.input-group__field::placeholder { color: var(--color-text-secondary); }
+.input-group--focus .input-group__field,
+.input-group__field:focus { border-color: var(--color-primary); border-width: 2px; }
+.input-group--error .input-group__field { border-color: var(--color-danger); }

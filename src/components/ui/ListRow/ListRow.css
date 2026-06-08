@@ -1,0 +1,13 @@
+.list-row {
+  display: flex; align-items: center; gap: var(--space-3);
+  padding: var(--space-3) var(--space-1); background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+.list-row__avatar {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--color-border); background-size: cover; background-position: center;
+}
+.list-row__text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.list-row__name { font-size: var(--font-md); font-weight: 600; color: var(--color-text-primary); }
+.list-row__secondary { font-size: 13px; color: var(--color-text-secondary); }
+.list-row__meta { font-size: 13px; color: var(--color-text-secondary); text-align: right; white-space: nowrap; }

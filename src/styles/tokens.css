@@ -1,0 +1,46 @@
+:root {
+  /* Color — semantic (bind to these, not primitives) */
+  --color-bg: #F9FAFB;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #2E2152;
+  --color-text-secondary: #6B7280;
+  --color-text-on-primary: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-primary: #6D28D9;
+  --color-primary-hover: #5B21B6;
+  --color-accent: #10B981;
+  --color-success: #047857;
+  --color-warning: #B45309;
+  --color-danger: #DC2626;
+
+  /* Spacing (8pt grid) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px;
+  --space-4: 16px; --space-6: 24px; --space-8: 32px;
+  --space-12: 48px; --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;  --radius-md: 12px;
+  --radius-lg: 16px; --radius-pill: 999px;
+
+  /* Type scale (ratio 1.2) */
+  --font-xs: 12px;  --font-sm: 14px;  --font-md: 16px;
+  --font-lg: 20px;  --font-xl: 24px;  --font-2xl: 32px;
+}
+
+/* Dark mode — auto-activates via system preference */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #111827;
+    --color-surface: #374151;
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #9CA3AF;
+    --color-text-on-primary: #FFFFFF;
+    --color-border: #6B7280;
+    --color-primary: #7C3AED;
+    --color-primary-hover: #6D28D9;
+    --color-accent: #34D399;
+    --color-success: #10B981;
+    --color-warning: #F59E0B;
+    --color-danger: #EF4444;
+  }
+}

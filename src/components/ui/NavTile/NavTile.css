@@ -1,0 +1,10 @@
+.nav-tile {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  width: 100px; height: 80px; border-radius: var(--radius-md); border: none; cursor: pointer;
+  background: var(--color-text-primary); padding: var(--space-3) var(--space-2);
+  transition: transform 0.15s;
+}
+.nav-tile:active { transform: scale(0.96); }
+.nav-tile__icon { font-size: 24px; color: var(--color-accent); }
+.nav-tile__label { font-size: 11px; font-weight: 500; color: var(--color-text-on-primary); text-align: center; }
+.nav-tile--active { outline: 2px solid var(--color-accent); outline-offset: 2px; }
